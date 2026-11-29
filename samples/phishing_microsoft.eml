@@ -1,0 +1,17 @@
+From: Microsoft Office 365 <microsoft@email-records.com>
+To: undisclosed-recipients:;
+Reply-To: support-desk@mail-helpdesk.example
+Return-Path: <bounce@email-records.com>
+Subject: High-severity alert: Phish delivered due to tenant or user override
+Date: Fri, 22 Jan 2021 16:22:00 +0000
+Authentication-Results: mx.example.net; spf=fail smtp.mailfrom=email-records.com; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Microsoft Office 365</p>
+<p>A high-severity alert was triggered. A phish message was delivered to a user mailbox.
+Action required immediately.</p>
+<p>Alert sent by Unknown to at.</p>
+<p><a href="http://office365-security-alerts.example.com/alert/view">View alert details</a></p>
+</body></html>

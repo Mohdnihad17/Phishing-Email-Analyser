@@ -1,0 +1,15 @@
+From: Priya Nair <priya@collegeclub.example>
+To: nihad@example.org
+Subject: Cyber club meeting on Friday
+Date: Mon, 24 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Nihad,
+
+The cyber club meets this Friday at 4 PM in Room 416. We will go through
+last week's CTF challenges. Slides: https://collegeclub.example/slides
+
+See you there,
+Priya
