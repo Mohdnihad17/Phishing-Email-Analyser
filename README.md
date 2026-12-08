@@ -1,6 +1,6 @@
 # Phishing Email Analysis
 
-Cyber Security Internship – Task 2
+
 
 This project has two parts:
 
